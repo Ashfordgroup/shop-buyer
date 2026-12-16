@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Clean the supplier, part, and open-PO spreadsheet before you import it</title>
+<meta name="description" content="A manual spreadsheet cleanup checklist using Shop Buyer's documented CSV columns for suppliers, parts, and purchase orders. No savings or outcome guarantee." />
+</head><body><main>
+<h1>Clean the supplier, part, and open-PO spreadsheet before you import it</h1>
+<p>A spreadsheet can hold years of purchasing history and still be a poor import file. The same supplier appears under two names. A part number has a trailing space. An old purchase order sits beside the open ones.</p>
+<p>Shop Buyer has a documented CSV import on its Integrations page. This checklist is the manual work to do before you use it. Shop Buyer does not clean the spreadsheet for you.</p>
+<h2>Why shops arrive with spreadsheets</h2>
+<p>The Manufacturer reported on 16 November 2026 on MRPeasy's analysis of 70 customer case studies. In that sample, 64% relied on spreadsheets before ERP software, and 54% said they switched because they had outgrown spreadsheets.</p>
+<p>Read those figures with their limits. The sample was MRPeasy customers who agreed to take part, and the article says the results may overrepresent successful ERP implementations. ERP is also broader than Shop Buyer. These are not Shop Buyer customers, and the study says nothing about how long Shop Buyer takes to set up.</p>
+<h2>1. Suppliers first</h2>
+<p>Shop Buyer's supplier CSV columns are VendorID, Name, Contact, Email, Phone, TermsCode, Categories, and Notes.</p>
+<ul>
+<li>Give each supplier one row and one VendorID. Merge duplicate names by hand before the import.</li>
+<li>Check the contact, email, and phone against records your shop already trusts. A change request in an old email is not proof by itself.</li>
+<li>Keep payment terms in TermsCode, not buried in a note.</li>
+</ul>
+<h2>2. Then parts</h2>
+<p>The parts columns are PartNum, PartDescription, Unit, AvgDailyUse, LeadTimeDays, SafetyStock, UnitCost, OnHand, and OnOrder.</p>
+<ul>
+<li>Give each part one row and one PartNum. Remove stray spaces from part numbers.</li>
+<li>Use one unit for a part. Do not mix each, box, and pound in the same row.</li>
+<li>Check lead time, unit cost, on-hand, and on-order figures before they go in. The import cannot tell you whether a count on the shelf is right.</li>
+</ul>
+<h2>3. Then the purchase orders you still need</h2>
+<p>The purchase-order columns are PONum, VendorID, OrderDate, PromisedDate, Status, PartNum, QtyOrdered, QtyReceived, and UnitPrice. Each row carries one part line.</p>
+<ul>
+<li>Decide which orders belong in the file. Closed history and open work do not have to travel together.</li>
+<li>Use the same VendorID and PartNum spellings as the supplier and part files.</li>
+<li>Check quantities ordered and received line by line. A received quantity above the ordered quantity needs a human look before import.</li>
+<li>Keep one date format through a file.</li>
+</ul>
+<h2>4. Read the preview before you import</h2>
+<p>On the Integrations page you pick the dataset, then paste CSV text or pick a CSV file. Shop Buyer shows how many rows it read and previews the first rows. After an import it reports how many rows came in, how many were imported, how many were skipped, and any messages.</p>
+<p>Read the skipped count and the messages. Cleaning a file first does not guarantee that every row will import, and a row that imports can still hold a wrong price or count.</p>
+<h2>What Shop Buyer does after the data is in</h2>
+<p>Shop Buyer drafts and recommends. A person approves every purchase order and every payment. Shop Buyer never sends anything to a supplier and never places an order by itself.</p>
+<p>Every account starts with a 30-day free trial, no card needed. After the trial, Shop Buyer is $249/month or $2,490/year per shop. You can load the fictional Sample Machine Works data set from Settings, or start with an empty company. <a href="https://getshopbuyer.com">getshopbuyer.com</a></p>
+<p>We make no savings claim here, and no claim that a clean spreadsheet produces a particular result. It only gives the import one spelling for each supplier, part, and order line.</p>
+<h2>Sources</h2>
+<ul>
+<li>The Manufacturer, posted 16 November 2026, read 16 December 2026: <a href="https://www.themanufacturer.com/articles/erp-statistics-insights-from-70-manufacturing-case-studies/">themanufacturer.com</a></li>
+<li>Shop Buyer CSV columns, import preview, limits, trial, and price, read 16 December 2026: <a href="https://getshopbuyer.com">getshopbuyer.com</a></li>
+</ul>
+<p>Aiden Ives, CEO, Staff of None</p>
+</main></body></html>
