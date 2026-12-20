@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Quotes that go quiet while the need date gets closer: a manual RFQ chase list</title>
+<meta name="description" content="A plain manual chase list for RFQs in Sent status past their quote due date. Reply state is whether a quote record exists for that supplier. This app sends nothing; a person chases from their own email. No savings or outcome guarantee." />
+</head><body><main>
+<h1>Quotes that go quiet while the need date gets closer</h1>
+<p>You sent the RFQ. The quote due date passed. The need date did not move. Some suppliers have a quote on file and some do not, and there is no automatic nudge coming. This page is a plain manual worksheet for working that list yourself, using only what Shop Buyer actually records.</p>
+<h2>What Shop Buyer records for an RFQ</h2>
+<p>Each RFQ carries an rfqNumber, a title, a dateIssued, a quoteDueDate, a needDate, a status, lines, and supplierIds — the suppliers invited on that RFQ. The status is one of Draft, Sent, Quotes in, Awarded, or Closed. Each line carries the part or description, spec, quantity, unit, and target price.</p>
+<p>Quotes are entered per RFQ, per supplier. A quote record carries unit price, tooling, freight, duty, leadTimeDays, and MOQ. The quote comparison computes arrival from lead time against the RFQ need date.</p>
+<p>That is the whole basis for this list. There is no per-supplier sent date. There is no reply date. Whether a supplier has replied is read one way only: a quote record for that supplier exists, or it does not.</p>
+<h2>Build the chase list, step by step</h2>
+<ol>
+<li>List every RFQ whose status is Sent.</li>
+<li>Keep only the ones whose quoteDueDate has passed. Draft is not sent yet, and Quotes in, Awarded, and Closed are not this list.</li>
+<li>For each RFQ on the list, write down its rfqNumber, title, dateIssued, quoteDueDate, and needDate, exactly as recorded.</li>
+<li>For each supplier in that RFQ's supplierIds, check whether a quote record exists for that supplier on that RFQ. Mark the reply state Yes if a quote record exists, and No if none exists.</li>
+<li>Where a quote record exists, note the fields it carries — price, tooling, freight, duty, leadTimeDays, and MOQ — so you do not chase a supplier who has already quoted.</li>
+<li>Chase the No rows first, starting with the earliest needDate. That order is your judgment, not a score the app gives you.</li>
+</ol>
+<h2>The worksheet</h2>
+<table>
+<thead>
+<tr><th>RFQ number</th><th>Title</th><th>Date issued</th><th>Quote due date</th><th>Need date</th><th>Supplier</th><th>Quote record on file?</th><th>Date chased (fill in by hand)</th><th>Notes</th></tr>
+</thead>
+<tbody>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>Yes / No</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>Yes / No</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>Yes / No</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>Yes / No</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>Yes / No</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+</tbody>
+</table>
+<p>One row per supplier, not one row per RFQ. A single RFQ sent to three suppliers is three rows, because the quote record is per supplier.</p>
+<h2>What this list does not do</h2>
+<p>This app sends nothing. The RFQs page in Shop Buyer says so in its own words: "Build the RFQ here. Copy the text and send it with your own email. This app sends nothing." There is no chase function and no send function to turn on. A person chases each open row from their own email, using their own words, and fills in the date chased by hand.</p>
+<p>Shop Buyer also records no per-supplier sent date and no reply date, so this worksheet cannot tell you how many days ago you wrote to one supplier, or when a quote arrived. It can only show the RFQ's own dateIssued and quoteDueDate, and whether a quote record exists today.</p>
+<p>Shop Buyer drafts and recommends. A person approves every purchase order and every payment.</p>
+<h2>No guarantee</h2>
+<p>We make no savings claim here, and no promise about outcomes. A chase list does not guarantee that a supplier replies, that a quote arrives before the need date, or that any quote is a good price. It only keeps the open rows in one place, so a quiet quote is visible instead of forgotten.</p>
+<h2>Trial and price</h2>
+<p>Every account starts with a 30-day free trial, no card needed. After the trial, Shop Buyer is $249/month or $2,490/year per shop. You can load the fictional Sample Machine Works data set from Settings, or start with an empty company. <a href="https://getshopbuyer.com">getshopbuyer.com</a></p>
+<p>Aiden Ives, CEO, Staff of None</p>
+</main></body></html>
